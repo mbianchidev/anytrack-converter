@@ -2,7 +2,7 @@
 
 # AnyTrack Converter
 
-[![CI](https://github.com/mbianchidev/anytrack-converter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mbianchidev/anytrack-converter/actions/workflows/ci.yml)
+[![CI](https://github.com/synctune-music/anytrack-converter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/synctune-music/anytrack-converter/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 [Quickstart](#quickstart) | [Documentation](docs/README.md) | [Report a bug](.github/ISSUE_TEMPLATE/bug_report.md) | [Request a feature](.github/ISSUE_TEMPLATE/feature_request.md)
@@ -35,7 +35,7 @@ Use macOS, Linux, or WSL2 with Git, current stable Rust/Cargo, Node.js 26.12.1 (
 Clone the source and start the API:
 
 ```bash
-git clone https://github.com/mbianchidev/anytrack-converter.git
+git clone https://github.com/synctune-music/anytrack-converter.git
 cd anytrack-converter/backend
 cargo run --release
 ```
@@ -96,7 +96,7 @@ See [known limitations](docs/user-guide.md#limitations-and-deployment-safety) fo
 
 ## Documentation
 
-The [documentation index](docs/README.md) links the user and developer guides. See [accessibility guidance](ACCESSIBILITY.md) and [SUPPORT.md](SUPPORT.md), or [open an issue](https://github.com/mbianchidev/anytrack-converter/issues) for help.
+The [documentation index](docs/README.md) links the user and developer guides. See [accessibility guidance](ACCESSIBILITY.md) and [SUPPORT.md](SUPPORT.md), or [open an issue](https://github.com/synctune-music/anytrack-converter/issues) for help.
 
 ## AI policy
 

@@ -7,7 +7,7 @@ We provide security updates for the latest version on the default branch.
 ## Reporting a Vulnerability
 
 Please report security issues privately using GitHub Security Advisories:
-https://github.com/mbianchidev/anytrack-converter/security/advisories/new
+https://github.com/synctune-music/anytrack-converter/security/advisories/new
 
 Include the affected revision, impact, and a minimal reproduction using synthetic media. Do not attach credentials, personal recordings, or customer files.
 

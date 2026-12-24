@@ -3,7 +3,7 @@
 ## Getting Help
 
 The primary support channel is GitHub Issues:
-https://github.com/mbianchidev/anytrack-converter/issues
+https://github.com/synctune-music/anytrack-converter/issues
 
 ## Filing Effective Issues
 
