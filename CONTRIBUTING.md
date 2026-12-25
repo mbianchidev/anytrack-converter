@@ -11,7 +11,7 @@ Use the current [native setup requirements](docs/user-guide.md#native-developmen
 ### Setup
 
 ```bash
-git clone https://github.com/mbianchidev/anytrack-converter.git
+git clone https://github.com/synctune-music/anytrack-converter.git
 cd anytrack-converter
 ```
 
@@ -60,4 +60,4 @@ Use generated audio and mock metadata for tests. Do not include personal recordi
 
 ## Communication Channels
 
-- GitHub Issues: https://github.com/mbianchidev/anytrack-converter/issues
+- GitHub Issues: https://github.com/synctune-music/anytrack-converter/issues

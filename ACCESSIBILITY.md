@@ -25,4 +25,4 @@ Follow the [developer accessibility checks](docs/development.md#accessibility-ch
 
 ## Reporting barriers
 
-Use the existing [issue tracker](https://github.com/mbianchidev/anytrack-converter/issues) for accessibility barriers, with reproduction steps and expected behavior. Do not include personal media or sensitive data. Report security concerns privately using [SECURITY.md](SECURITY.md).
+Use the existing [issue tracker](https://github.com/synctune-music/anytrack-converter/issues) for accessibility barriers, with reproduction steps and expected behavior. Do not include personal media or sensitive data. Report security concerns privately using [SECURITY.md](SECURITY.md).
